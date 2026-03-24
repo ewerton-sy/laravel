@@ -10,7 +10,134 @@ class Principal extends Controller
         echo 'Página Principal';
     }
 
-    
+    function somar(int $p1, int $p2){
+        // echo "$p1 + $p2 = " . ($p1 + $p2);
+        return view('somar', ['p1' => $p1, 'p2' => $p2]);
+    }
+    function multiplicar(int $p1, int $p2){
+        // echo "$p1 + $p2 = " . ($p1 + $p2);
+        return view('multiplicar', ['p1' => $p1, 'p2' => $p2]);
+    }
+    function subtrair(int $p1, int $p2){
+        // echo "$p1 + $p2 = " . ($p1 + $p2);
+        return view('subtrair', ['p1' => $p1, 'p2' => $p2]);
+    }
+    function dividir(int $p1, int $p2){
+        // echo "$p1 + $p2 = " . ($p1 + $p2);
+        return view('dividir', ['p1' => $p1, 'p2' => $p2]);
+    }
+
+    function produtos(){
+        $produtos = [
+            "produto1" => [
+                "id" => 1,
+                "nome" => "computador",
+                "preco" => 100
+            ],
+            "produto2" => [
+                "id" => 2,
+                "nome" => "teclado",
+                "preco" => 50
+            ],
+            "produto3" => [
+                "id" => 3,
+                "nome" => "mouse",
+                "preco" => 30
+            ],
+            "produto4" => [
+                "id" => 4,
+                "nome" => "monitor",
+                "preco" => 700
+            ],
+            "produto5" => [
+                "id" => 5,
+                "nome" => "impressora",
+                "preco" => 450
+            ],
+            "produto6" => [
+                "id" => 6,
+                "nome" => "scanner",
+                "preco" => 300
+            ],
+            "produto7" => [
+                "id" => 7,
+                "nome" => "notebook",
+                "preco" => 2500
+            ],
+            "produto8" => [
+                "id" => 8,
+                "nome" => "tablet",
+                "preco" => 1200
+            ],
+            "produto9" => [
+                "id" => 9,
+                "nome" => "smartphone",
+                "preco" => 1800
+            ],
+            "produto10" => [
+                "id" => 10,
+                "nome" => "headset",
+                "preco" => 150
+            ],
+            "produto11" => [
+                "id" => 11,
+                "nome" => "caixa de som",
+                "preco" => 200
+            ],
+            "produto12" => [
+                "id" => 12,
+                "nome" => "webcam",
+                "preco" => 120
+            ],
+            "produto13" => [
+                "id" => 13,
+                "nome" => "microfone",
+                "preco" => 250
+            ],
+            "produto14" => [
+                "id" => 14,
+                "nome" => "HD externo",
+                "preco" => 400
+            ],
+            "produto15" => [
+                "id" => 15,
+                "nome" => "SSD",
+                "preco" => 350
+            ],
+            "produto16" => [
+                "id" => 16,
+                "nome" => "placa de vídeo",
+                "preco" => 2000
+            ],
+            "produto17" => [
+                "id" => 17,
+                "nome" => "memória RAM",
+                "preco" => 300
+            ],
+            "produto18" => [
+                "id" => 18,
+                "nome" => "fonte",
+                "preco" => 280
+            ],
+            "produto19" => [
+                "id" => 19,
+                "nome" => "gabinete",
+                "preco" => 350
+            ],
+            "produto20" => [
+                "id" => 20,
+                "nome" => "roteador",
+                "preco" => 220
+            ],
+            "produto21" => [
+                "id" => 21,
+                "nome" => "switch",
+                "preco" => 260
+            ],
+        ];
+
+        return view('compras', ["produtos" => $produtos]);
+    }
 }
 
 
